@@ -1,0 +1,21 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#060606"/>
+  <circle cx="600" cy="315" r="180" fill="url(#paint0_radial)"/>
+  <circle cx="600" cy="315" r="160" fill="#C81E1E"/>
+  <circle cx="600" cy="315" r="132" fill="#EF4444"/>
+  <text x="600" y="160" text-anchor="middle" fill="#F5F5F5" font-size="34" font-family="Arial, sans-serif" letter-spacing="8">
+    PUSH THE BUTTON
+  </text>
+  <text x="600" y="332" text-anchor="middle" fill="#FFFFFF" font-size="88" font-family="Arial, sans-serif" font-weight="700">
+    PUSH
+  </text>
+  <text x="600" y="520" text-anchor="middle" fill="#A3A3A3" font-size="28" font-family="Arial, sans-serif">
+    Last player standing wins the USDC pot.
+  </text>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 315) rotate(90) scale(220)">
+      <stop stop-color="#F87171" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#F87171" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
